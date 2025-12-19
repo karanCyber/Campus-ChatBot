@@ -1,0 +1,21 @@
+{
+  "name": "campus-chatbot",
+  "version": "1.0.0",
+  "description": "Campus Chatbot - An intelligent virtual assistant for university-related information",
+  "main": "app.py",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "chatbot",
+    "nlp",
+    "flask",
+    "campus"
+  ],
+  "author": "Rohit, Tejas, Karan, Ahmed, Sonika",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  },
+  "devDependencies": {}
+}
